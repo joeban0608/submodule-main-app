@@ -1,0 +1,3 @@
+[submodule "src/share-ui-repo"]
+	path = src/share-ui-repo
+	url = https://github.com/joeban0608/submoudle-share-ui.git
